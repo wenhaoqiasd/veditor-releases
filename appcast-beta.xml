@@ -3,6 +3,15 @@
     <channel>
         <title>Vexa Beta</title>
         <item>
+            <title>0.0.1-beta.120</title>
+            <pubDate>Fri, 18 Dec 2026 06:31:45 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>22001</sparkle:version>
+            <sparkle:shortVersionString>0.0.1-beta.120</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/wenhaoqiasd/veditor-releases/releases/download/beta-22001/Vexa-Beta-22001.zip" length="29233159" type="application/octet-stream" sparkle:edSignature="KKHINP1kd97sgzLJNVH41lY459hbziiOtonW7ybxQAMYqYw8FrzXcKNnRNi+zfIWw5UFPfH1/7Ij4jRilOAbCA==" />
+        </item>
+    <item>
             <title>0.0.1-beta.119</title>
             <pubDate>Thu, 17 Dec 2026 04:19:37 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -10,15 +19,6 @@
             <sparkle:shortVersionString>0.0.1-beta.119</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/wenhaoqiasd/veditor-releases/releases/download/beta-21901/Vexa-Beta-21901.zip" length="29216458" type="application/octet-stream" sparkle:edSignature="fRc500uyB/CdYMDElrLPsXUrS9tqn0j/k7kiG7bNqLW6ud0z+FRzj9BOOH5PTrpPyIlmtUI/WfIqKHeKMCA5Dg==" />
-        </item>
-    <item>
-            <title>0.0.1-beta.118</title>
-            <pubDate>Wed, 16 Dec 2026 14:14:04 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>21801</sparkle:version>
-            <sparkle:shortVersionString>0.0.1-beta.118</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/wenhaoqiasd/veditor-releases/releases/download/beta-21801/Vexa-Beta-21801.zip" length="29215385" type="application/octet-stream" sparkle:edSignature="Kd194P903TUgQvUwFmEEk++1MGnbARU11pWbPzuGFGEqIFglJDqpXiqrsVr/fPPSCnwaW/4qgfes+GMJpv/9Dg==" />
         </item>
     </channel>
 </rss>
