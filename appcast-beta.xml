@@ -3,6 +3,15 @@
     <channel>
         <title>Vexa Beta</title>
         <item>
+            <title>0.0.1-beta.149</title>
+            <pubDate>Sat, 26 Dec 2026 17:38:21 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>24901</sparkle:version>
+            <sparkle:shortVersionString>0.0.1-beta.149</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/wenhaoqiasd/veditor-releases/releases/download/beta-24901/Vexa-Beta-24901.zip" length="177796620" type="application/octet-stream" sparkle:edSignature="26R8CDEaKFgVWYW6Ws9xrjzRFNe0QQUX7mzVXS4j6MoNVUX1rtskNIZlzIwZMO/tt8vjsNJR3P4ag/QyTcZeDQ==" />
+        </item>
+    <item>
             <title>0.0.1-beta.148</title>
             <pubDate>Sat, 26 Dec 2026 13:56:35 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -10,15 +19,6 @@
             <sparkle:shortVersionString>0.0.1-beta.148</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/wenhaoqiasd/veditor-releases/releases/download/beta-24801/Vexa-Beta-24801.zip" length="177794279" type="application/octet-stream" sparkle:edSignature="xo6n9IVB6aDdruhYTfEveWuuk3dN8G179YCNEYs81wzSTSDl3jRqAxYWTL0SeTAAQfP0ZC6DhKfV86cp+O7SCw==" />
-        </item>
-    <item>
-            <title>0.0.1-beta.147</title>
-            <pubDate>Sat, 26 Dec 2026 10:24:20 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>24701</sparkle:version>
-            <sparkle:shortVersionString>0.0.1-beta.147</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/wenhaoqiasd/veditor-releases/releases/download/beta-24701/Vexa-Beta-24701.zip" length="177792532" type="application/octet-stream" sparkle:edSignature="MoCTGe3s3/aPaWfUR+Jcwv0+hnozcP6cq13dxAdtIqF0tJ5ZimWbDlxP48YbwZWcF3Bt3zOIHQlhI2uolqjrAA==" />
         </item>
     </channel>
 </rss>
